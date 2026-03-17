@@ -1,0 +1,46 @@
+{
+  "failedSites": [
+    {
+      "siteNumber": "517651615",
+      "objectId": 517651615,
+      "siteInfo": {
+        "type": "VS",
+        "objectId": 517651615,
+        "siteNumber": "517651615",
+        "location": {
+          "lat": -32.1603073007632,
+          "long": 115.962003998687
+        },
+        "roadname": "Tonkin Hwy",
+        "locationDesc": "Forrest Rd",
+        "latestYear": 2020,
+        "roadDir": null
+      },
+      "error": "Request error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+      "responseContent": "",
+      "failedAt": "2025-09-27T02:27:37.083762"
+    },
+    {
+      "siteNumber": "53700",
+      "objectId": 572606944,
+      "siteInfo": {
+        "type": "SC",
+        "objectId": 572606944,
+        "siteNumber": "53700",
+        "location": {
+          "lat": -17.717138,
+          "long": 122.279801
+        },
+        "roadname": "Broome Cape Leveque Rd",
+        "locationDesc": "North of Manari Rd",
+        "latestYear": 2024,
+        "roadDir": "North"
+      },
+      "error": "HTTP error 500",
+      "responseContent": "<!DOCTYPE html>\r\n<html>\r\n    <head>\r\n        <title>Object reference not set to an instance of an object.</title>\r\n        <meta name=\"viewport\" content=\"width=device-width\" />\r\n        <style>\r\n         body {font-family:\"Verdana\";font-weight:normal;font-size: .7em;color:black;} \r\n         p {font-family:\"Verdana\";font-weight:normal;color:black;margin-top: -5px}\r\n         b {font-family:\"Verdana\";font-weight:bold;color:black;margin-top: -5px}\r\n         H1 { font-family:\"Verdana\";font-weight:normal;font-size:18pt;color:red }\r\n         H2 { font-family:\"Verdana\";font-weight:normal;font-size:14pt;color:maroon }\r\n         pre {font-family:\"Consolas\",\"Lucida Console\",Monospace;font-size:11pt;margin:0;padding:0.5em;line-height:14pt}\r\n         .marker {font-weight: bold; color: black;text-decoration: none;}\r\n         .version {color: gray;}\r\n         .error {margin-bottom: 10px;}\r\n         .expandable { text-decoration:underline; font-weight:bold; color:navy; cursor:pointer; }\r\n         @med",
+      "failedAt": "2025-09-27T02:35:04.633243"
+    }
+  ],
+  "totalFailed": 2,
+  "failedAt": "2025-09-27T03:11:09.899346"
+}
